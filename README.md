@@ -1,5 +1,12 @@
 # leaderboard
 
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.** Its successor is
+> [blis-config-search](https://github.com/inference-sim/blis-config-search): deterministic BLIS
+> experiment sweeps and the static site that publishes their reports, at
+> <https://inference-sim.github.io/blis-config-search/>. Open new issues and contributions there.
+> The rest of this README is kept for historical reference.
+
 A leaderboard for [BLIS](https://github.com/inference-sim/inference-sim), the
 Blackbox Inference Simulator: publish and compare simulated LLM inference
 deployments — model, hardware, serving configuration, workload, and offered load —
